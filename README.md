@@ -24,42 +24,27 @@ Users will be able to add and remove books, search by title or author, organize 
 
 This project will use the data structures covered in CS 210 to organize information and make different features work. Each structure will have a specific purpose in the program.
 
-### 1. List
+- **List:** The list will store the books in the user's personal library. Each book will contain information such as its ID, title, author, genre, and reading status. It will allow users to add, remove, and display books in their collection.
 
-The list will store the books in the user's personal library. Each book will contain information such as its ID, title, author, genre, and reading status. It will allow users to add, remove, and display books in their collection.
+- **Stack:** The stack will keep track of the user's most recent actions. It will follow the Last In, First Out (LIFO) rule, meaning the most recent action will be the first one available to undo. For example, if a user accidentally removes a book, they can use the undo feature to restore it.
 
-### 2. Stack
+- **Queue:** The queue will organize the user's reading wishlist. It will follow the First In, First Out (FIFO) rule, meaning the first book added to the reading queue will be the first one selected as the next book to read.
 
-The stack will keep track of the user's most recent actions. It will follow the Last In, First Out (LIFO) rule, meaning the most recent action will be the first one available to undo. For example, if a user accidentally removes a book, they can use the undo feature to restore it.
+- **Hash Table:** The hash table will help users find books quickly. It will connect a book's unique ID to its stored information, allowing the program to search for a specific book without having to go through the entire collection.
 
-### 3. Queue
+- **Tree:** A binary search tree will organize book genres alphabetically. Each genre will be stored as a node, making it easier to browse and find books belonging to a particular category.
 
-The queue will organize the user's reading wishlist. It will follow the First In, First Out (FIFO) rule, meaning the first book added to the reading queue will be the first one selected as the next book to read.
-
-### 4. Hash Table
-
-The hash table will help users find books quickly. It will connect a book's unique ID to its stored information, allowing the program to search for a specific book without having to go through the entire collection.
-
-### 5. Tree
-
-A binary search tree will organize book genres alphabetically. Each genre will be stored as a node, making it easier to browse and find books belonging to a particular category.
-
-### 6. Graph
-
-The graph will represent connections between books that share similar genres. Each book will be represented as a vertex, and edges will connect books that have something in common. These connections can be used to suggest other books the user might enjoy.
+- **Graph:** The graph will represent connections between books that share similar genres. Each book will be represented as a vertex, and edges will connect books that have something in common. These connections can be used to suggest other books the user might enjoy.
 
 ## Technologies planned
 
 - C++
-- C++17
 - Standard Template Library (STL)
 - File handling for saving and loading book information
 
 ## Expected Outcome
 
 The goal of this project is to create a simple and useful way to manage a personal book collection. By combining the data structures learned in CS 210, the program will make it easier to organize books, keep track of reading progress, search for specific titles, and discover books with similar genres.
-
-The project will also provide practice applying data structures to a real-world problem instead of using them only in separate examples.
 
 ## Current Project Status
 
